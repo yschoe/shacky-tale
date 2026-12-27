@@ -1,24 +1,24 @@
 # Shacky Tale
 
-A Simple role-playing game originally written in Pascal for a college project (1989).
+*Updated by ChatGPT Codex (GPT-6).*
 
-See [shacky_python/README.md](shacky_python/README.md) to see how to run the game.
+A simple role-playing game originally written in Pascal for a college project (1989).
 
-Source code:
-* Original Pascal code: [shacky_t/](shacky_t)
-* Ported by ChatGPT Codex to Python: [shacky_python/](shacky_python)
-* Ported by ChatGPT Codex to Javascript: [shacky_web/](shacky_python)
-  * Runs in a browser. See the [shacky_web/README.md](shacky_web/README.md)
-  * You can try it here: [https://people.engr.tamu.edu/choe/choe/shacky_web/index.html](https://people.engr.tamu.edu/choe/choe/shacky_web/index.html)
+## Play Shacky Tale
 
-Log files:
-* Codex-genedated log: [log.md](log.md)
-* Codex-genedated transcript, including the prompts [transcript.md](transcript.md)
+- **Isometric web edition.** Explore the original Stage 1 map in full-color 3D, bump into monsters to attack, and discover colorized portraits in the quest journal. Open `shacky-web-3d/index.html` in a browser to play offline with music and sound effects. [Isometric edition guide](shacky-web-3d/README.md)
+- **Classic web port.** The JavaScript port runs in a browser. [Web port guide](shacky_web/README.md) · [Play online](https://people.engr.tamu.edu/choe/choe/shacky_web/index.html)
+- **Python port.** [Python port guide](shacky_python/README.md)
+- **Original Pascal source.** [shacky_t/](shacky_t)
 
-Concept, coding, design: Yoonsuck Choe
-Music: Ahran Lee, Anya Kim 
+## Project logs
 
-Some screenshots:
+- [Codex session log](log.md)
+- [Codex transcript and prompts](transcript.md)
+
+Yoonsuck Choe created, programmed, and designed the original game. Ahran Lee and Anya Kim composed its music.
+
+## Screenshots
 ![splash](img/img1.png)
 
 ![instr](img/img2.png)
